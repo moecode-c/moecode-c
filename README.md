@@ -6,16 +6,17 @@
 
 ###
 
-**SWE @ El Zatuna · Software Tech Lead @ Tawsela · IBM SkillsBuild Student Ambassador**
+**CTO & Co-founder @ Datshy · SWE @ El Zatuna · Vice President @ MSP MIU · Specialist @ Codeforces**
 
-Full-Stack Developer focused on building scalable, clean, and user-friendly systems. Currently a Computer Science student at Misr International University (GPA 3.8 — Rank #4), shipping production platforms across web, mobile, and ride-hailing.
+Full-Stack Developer focused on building scalable, clean, and user-friendly systems. Currently a Computer Science student at Misr International University (GPA 3.8 — Rank #4), shipping production platforms across web and mobile.
 
-- 🚖 Tech-lead **Tawsela** (Ride-Hailing Platform) — rider/driver apps + admin dashboard
+- 🚀 CTO & Co-founder of **[Datshy](https://datshy.com/)** — live quizzes, assignments and evaluations for learning organizations
+- 🏆 **Codeforces Specialist** — first MIU student to reach the rank
 - 🎓 SWE **El Zatuna** courses platform — serving **800+ students** in production
-- 🤝 Head of Technology @ **Microsoft Student Partners (MSP)** — 10+ sessions, hackathon lead & judge
+- 🤝 Vice President @ **Microsoft Student Partners (MSP) MIU** — 10+ sessions, hackathon lead & judge
 - 🧑‍🏫 Teaching Co-Assistant @ MIU — supporting **500+ students** in labs
 - 📺 Content creator on YouTube (`codingtutorialMIU`) — **100,000+ views** & **4,500+ watch hours** across 50+ videos on Coding, Math & Physics
-- 🌐 Portfolio: **[moeportfoliov2.vercel.app](https://moeportfoliov2.vercel.app/)** (20+ projects)
+- 🌐 Portfolio: **[moeportfoliov2.vercel.app](https://moeportfoliov2.vercel.app/)** (39 projects)
 
 ###
 
@@ -26,12 +27,19 @@ Full-Stack Developer focused on building scalable, clean, and user-friendly syst
 
 <h2 align="left">💼 Experience</h2>
 
-- **Software Tech Lead** — Tawsela (Ride-Hailing Platform) · *02/2026 – Present*
-- **IBM SkillsBuild Student Ambassador** · *03/2026 – Present* — promoted IBM SkillsBuild through 5+ events
-- **Software Engineer** — [El Zatuna](https://elzatuna.com/) · *12/2025 – Present* — Laravel · PHP · SQL · Blade
+- **CTO & Co-founder** — [Datshy](https://datshy.com/) · *11/2026 – Present* — React · TypeScript · Express · MongoDB · Socket.io · React Native
+- **Software Engineer** — [El Zatuna](https://elzatuna.com/) · *01/2026 – Present* — Laravel · PHP · SQL · Blade
+- **IBM SkillsBuild Student Ambassador** · *03/2026 – Present* — 5+ events, Contributor badge
 - **Teaching Co-Assistant** — Misr International University · *09/2025 – Present*
-- **Full-Stack Developer Intern** — Mezatech ([fixtechegypt.com](https://fixtechegypt.com/)) — Laravel · PHP · Next.js · TypeScript · Docker Compose · 40+ tasks via Linear
-- **Head of Technology** — Microsoft Student Partners · *08/2025 – Present*
+- **DevSecOps & Development Lead Engineer** — Digital Twin · *02/2026 – 09/2026* — released 6 mobile products to the app stores
+- **Full-Stack Developer Intern** — Mezatech ([fixtechegypt.com](https://fixtechegypt.com/)) · *12/2025 – 02/2026* — Laravel · PHP · Next.js · TypeScript · Docker Compose · 40+ tasks via Linear
+- **Front-End Developer Intern** — CTC MENA · *06/2025 – 11/2025*
+- **Programming Tutor** — Freelance · *05/2024 – 10/2026*
+
+**Leadership & programs**
+
+- **Vice President** — Microsoft Student Partners MIU · *07/2026 – Present* (Head of Technology · *08/2025 – 07/2026*)
+- **Mentee, ElevateMe Program (FY27)** — PwC · *10/2026 – Present*
 
 ###
 
@@ -39,8 +47,12 @@ Full-Stack Developer focused on building scalable, clean, and user-friendly syst
 
 | Project | Stack | Link |
 | --- | --- | --- |
+| **Datshy** — Live Quiz & Evaluation Platform | MERN · TypeScript · Socket.io · React Native | [datshy.com](https://datshy.com/) |
+| **Outfit The Day** — Multi-Vendor Marketplace | Next.js · NestJS · MongoDB | [Repository](https://github.com/moecode-c/Outfit-The-Day) |
+| **CodeOpsDeck** — VS Code DevOps Extension | TypeScript · Docker · VS Code API | [Repository](https://github.com/moecode-c/CodeOpsDeck) |
+| **CF Arcade** — Codeforces Dashboard | JavaScript · Codeforces API | [Live](https://moecode-c.github.io/Codeforces-Dashboard/) |
 | **CrystalDBC** — Real-Estate Platform (Dubai) | MongoDB · Express · React · Node | [crystaldbc.com](https://www.crystaldbc.com/) |
-| **Tawsela** — Ride-Hailing App | React Native · NestJS · Google APIs | — |
+| **InWay** — Ride-Hailing Platform | React Native · NestJS · Google APIs | [App Store](https://apps.apple.com/eg/app/id6792368888) |
 | **El Zatuna** — Courses Platform | Laravel · PHP · Blade · Docker | [elzatuna.com](https://elzatuna.com/) |
 | **MSP Tech Club Website** | MERN | [msp-miu.tech](https://msp-miu.tech/) |
 | **Plants vs. Zombies** 🏆 *Best Project (Top 1) — MIU OOP Course* | Java · JavaFX · OOP | [Repository](https://github.com/moecode-c/PlantsVsZombies) |
@@ -65,9 +77,12 @@ Full-Stack Developer focused on building scalable, clean, and user-friendly syst
 <div align="left">
   <img src="https://img.shields.io/badge/React_Native-61DAFB?logo=react&logoColor=black&style=for-the-badge" height="32" alt="react native" />
   <img src="https://img.shields.io/badge/Flutter-02569B?logo=flutter&logoColor=white&style=for-the-badge" height="32" alt="flutter" />
+  <img src="https://img.shields.io/badge/Expo-000020?logo=expo&logoColor=white&style=for-the-badge" height="32" alt="expo" />
   <img src="https://img.shields.io/badge/Node.js-339933?logo=nodedotjs&logoColor=white&style=for-the-badge" height="32" alt="nodejs" />
   <img src="https://img.shields.io/badge/Express-000000?logo=express&logoColor=white&style=for-the-badge" height="32" alt="express" />
   <img src="https://img.shields.io/badge/NestJS-E0234E?logo=nestjs&logoColor=white&style=for-the-badge" height="32" alt="nestjs" />
+  <img src="https://img.shields.io/badge/Socket.io-010101?logo=socketdotio&logoColor=white&style=for-the-badge" height="32" alt="socket.io" />
+  <img src="https://img.shields.io/badge/Prisma-2D3748?logo=prisma&logoColor=white&style=for-the-badge" height="32" alt="prisma" />
   <img src="https://img.shields.io/badge/PHP-777BB4?logo=php&logoColor=white&style=for-the-badge" height="32" alt="php" />
   <img src="https://img.shields.io/badge/Laravel-FF2D20?logo=laravel&logoColor=white&style=for-the-badge" height="32" alt="laravel" />
   <img src="https://img.shields.io/badge/MongoDB-47A248?logo=mongodb&logoColor=white&style=for-the-badge" height="32" alt="mongodb" />
@@ -88,6 +103,8 @@ Full-Stack Developer focused on building scalable, clean, and user-friendly syst
   <img src="https://img.shields.io/badge/Cloudflare_R2-F38020?logo=cloudflare&logoColor=white&style=for-the-badge" height="32" alt="cloudflare r2" />
   <img src="https://img.shields.io/badge/Cloudinary-3448C5?logo=cloudinary&logoColor=white&style=for-the-badge" height="32" alt="cloudinary" />
   <img src="https://img.shields.io/badge/Supabase-3FCF8E?logo=supabase&logoColor=white&style=for-the-badge" height="32" alt="supabase" />
+  <img src="https://img.shields.io/badge/Firebase-DD2C00?logo=firebase&logoColor=white&style=for-the-badge" height="32" alt="firebase" />
+  <img src="https://img.shields.io/badge/GitHub_Actions-2088FF?logo=githubactions&logoColor=white&style=for-the-badge" height="32" alt="github actions" />
   <img src="https://img.shields.io/badge/Git-F05032?logo=git&logoColor=white&style=for-the-badge" height="32" alt="git" />
   <img src="https://img.shields.io/badge/GitHub-181717?logo=github&logoColor=white&style=for-the-badge" height="32" alt="github" />
 </div>
